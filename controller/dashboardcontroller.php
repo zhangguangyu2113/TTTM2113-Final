@@ -309,7 +309,6 @@ Keep the analysis concise but informative.
                 CURLINFO_HTTP_CODE
             );
 
-            curl_close($ch);
 
             $lastCode = $httpCode;
 
